@@ -31,7 +31,7 @@ A 12-step read-only diagnostic (RBAC, Defender, network, Key Vault, backup, gove
 Official template repositories for two business units (Next.js, FastAPI, WPF, Revit and Python starters), contribution rules, issue/PR templates and AI-assistant rules. CI/CD, scheduled jobs, health monitors and backups on my own products.  
 `GitHub Actions` `gh CLI` `AGENTS.md`
 
-**Workato + Power Apps + Autodesk Forma / ACC** · *incoming administrator, handover in progress*  
+**Workato + Power Apps + Autodesk Forma / ACC** · *Workato workspace administrator; automation handover from Autodesk in progress*  
 Taking over from Autodesk the administration and support of an automation that generates a project's Master Document Register. Autodesk built the recipes. I versioned them and wrote the architecture, operations and support documentation and the acceptance-test plan.  
 `Workato` `Power Apps` `Autodesk Platform Services` `Webhooks`
 
